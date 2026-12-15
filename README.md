@@ -35,4 +35,4 @@ AI-generated code.
 Next.js development.
 Based in Asia (UTC+7), with overlap into EU working hours.
 
-📋 [Production Health Audit — from $750, report within two weeks →](https://www.shlomi.dev/audit)
+📋 [Production Health Audit — from $1,500, report within two weeks →](https://www.shlomi.dev/audit)
