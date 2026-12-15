@@ -12,11 +12,12 @@ AI-generated code.
 
 *Client names withheld — I don't publish client names without permission.*
 
-- **High-traffic SSR marketplace** — stopped recurring production crashes
-  that had been reported as a memory leak. The real cause was SSR running on
-  every request, bot traffic included; fixed it with an SSR route allowlist
-  and a cap on concurrent renders with client-side fallback. Also migrated
-  the frontend to a new backend architecture with zero downtime.
+- **High-traffic SSR marketplace** — helped stabilise a production server
+  that kept crashing. There were two problems: a memory leak on every server
+  render, fixed with per-request clean-up, and too much server rendering, bot
+  traffic included, limited with an SSR route allowlist and a cap on concurrent
+  renders with client-side fallback. Also migrated the frontend to a new
+  backend architecture with zero downtime.
 - **LegalTech platform** *(70+ PostgreSQL tables)* — built most of the frontend,
   including reusable data tables for complex legal records and a
   high-performance AI chat interface.
