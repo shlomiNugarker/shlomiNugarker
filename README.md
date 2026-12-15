@@ -1,48 +1,38 @@
-<div align="center">
+# Hi, I'm Shlomi 👋
 
-# Shlomi Nugarker
-### Frontend Engineer
-**React • TypeScript • Next.js**
+**I fix React & Next.js apps that are already in production.**
 
-I build scalable, high-performance user interfaces with a strong focus on clean architecture, maintainable code, and pixel-perfect UX.
+Slow, unstable, or built fast with AI and now buckling under real users —
+that's the work I take on. Performance, SSR crashes under load, and hardening
+AI-generated code.
 
-[Portfolio](https://shlomi.dev) • [GitHub](https://github.com/shlomiNugarker) • [Email](mailto:shlomin1231@gmail.com)
+🌐 [shlomi.dev](https://www.shlomi.dev) · 💼 [LinkedIn](https://www.linkedin.com/in/shlomi-nugarker) · ✉️ shlomin1231@gmail.com
 
-</div>
+### 🔧 Selected Client Work
 
----
+*Client names withheld — I don't publish client names without permission.*
 
-## 🎯 Focus
+- **High-traffic SSR marketplace** — stopped recurring production crashes
+  that had been reported as a memory leak. The real cause was SSR running on
+  every request, bot traffic included; fixed it with an SSR route allowlist
+  and a cap on concurrent renders with client-side fallback. Also migrated
+  the frontend to a new backend architecture with zero downtime.
+- **LegalTech platform** *(70+ PostgreSQL tables)* — built most of the frontend,
+  including reusable data tables for complex legal records and a
+  high-performance AI chat interface.
+- **Corporate-wellness marketing site** - bilingual Hebrew/English with full RTL, Markdown-driven content so the team updates pages without a developer.
 
-- ⚛️ **Modern React & Next.js applications**
-- 🏗️ **Component-driven architecture**
-- ⚡ **Performance-conscious UI development**
-- 📘 **Clean, readable, and scalable TypeScript code**
+### 🛠 Tech
 
----
-
-## 🛠 Tech Stack
-
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![Sass](https://img.shields.io/badge/-SCSS-CC6699?style=flat-square&logo=sass&logoColor=white)
-![Redux](https://img.shields.io/badge/-Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
-
-![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Webpack](https://img.shields.io/badge/-Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=black)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+**Core** — React · Next.js · TypeScript · Node.js
+**Performance & Stability** — SSR · Core Web Vitals · memory profiling · SEO
+**Data & Integrations** — PostgreSQL · MongoDB · Stripe · Airtable · AI APIs
+**Styling** — Tailwind CSS
 
 ---
 
-## 🚀 Experience Highlights
+**Available for contract work** — production rescue, performance audits, and
+Next.js development.
+Based in Asia (UTC+7), with overlap into EU working hours.
 
-* **Production Systems:** Built and maintained frontend systems used by real users.
-* **Complex UI:** Implemented features like dialogs, carousels, and drag & drop interactions.
-* **Performance:** Optimized rendering performance and Core Web Vitals.
-* **Pixel Perfect:** Translated Figma designs into accurate, responsive interfaces.
-
----
+📋 [Production Health Audit — from $750, report within two weeks →](https://www.shlomi.dev/audit)
